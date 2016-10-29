@@ -1,5 +1,3 @@
-## Installation
-
 Basic knowledge of UNIX/Linux command-line interface is expected to install and use phasTER tool set. If you are not comfortable using the command-line then take help from your Linux administrator or geeky colleague. Follow these steps to generate phasTER binaries for your machine:
 
 1. Download the archive for latest phasTER version from our release page: https://github.com/atulkakrana/phasTER/releases
