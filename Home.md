@@ -1,4 +1,4 @@
-##phasTER tool-set for phased clusters discovery
+## phasTER tool-set for phased clusters discovery
 
 version: rc1    
 updated: 10/24/2015    
