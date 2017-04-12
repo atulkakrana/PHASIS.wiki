@@ -1,7 +1,7 @@
 ## ***PHASIS***: a computational suite for de novo discovery and characterization of phased, siRNA-generating loci and their miRNA triggers
 
-version: v3    
-updated: 04/12/2017   
+**version**: v3    
+**updated**: 04/12/2017   
 **Note: Wiki is being expanded, and must be complete by 18-Apr-2017**    
 
 **PHASIS** is a parallelized toolset for discovery and in-depth characterization of phased siRNAs clusters. It has three user accessible components that enables discovery of phased siRNA loci from tens to hundreds of sRNA libraries, performs quantification, annotation and comparison of ***PHAS*** summaries between libraries from different treatments or stages or tissues, and finally identifies miRNA triggers of these ***PHAS*** loci. ***PHASIS*** provides several output files and these are described in detail in tool-specific sections. The three ***PHASIS*** components are:
