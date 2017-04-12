@@ -1,4 +1,4 @@
-## ***PHASIS*** suite for phased clusters discovery
+## ***PHASIS***: a computational suite for de novo discovery and characterization of phased, siRNA-generating loci and their miRNA triggers
 
 version: v3    
 updated: 04/12/2017   
