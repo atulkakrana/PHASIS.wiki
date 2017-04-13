@@ -12,7 +12,7 @@
 
 **3.** **phastrigs**: Identifies miRNAs triggers for ***PHAS*** loci, if PARE data is provided then PARE-supported triggers are reported. It should be noted that the additional experimental data is optional and `phastrigs` can identify miRNA triggers with high accuracy even without such data.
 
-**Author: **     
+**Author:**     
 Atul Kakrana       
 kakrana@udel.edu    
 
