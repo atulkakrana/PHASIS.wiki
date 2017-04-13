@@ -4,7 +4,7 @@
 **updated**: 04/12/2017   
 **Note: Wiki is being expanded, and must be complete by 18-Apr-2017**    
 
-**PHASIS** is the "first" toolset for discovery and in-depth characterization of phased siRNAs clusters. It consists of three user accessible components that enables discovery of phased siRNA loci from tens to hundreds of sRNA libraries, performs quantification, annotation and comparison of ***PHAS*** summaries between libraries from different treatments or stages or tissues, and finally identifies miRNA triggers of these ***PHAS*** loci. ***PHASIS*** provides several output files and these are described in detail in tool-specific sections. The three ***PHASIS*** components are:
+***PHASIS*** is the "first" toolset for discovery and in-depth characterization of phased siRNAs clusters. It consists of three user accessible components that enables discovery of phased siRNA loci from tens to hundreds of sRNA libraries, performs quantification, annotation, and comparison of *PHAS* summaries between libraries from different treatments or stages or tissues, and finally identifies miRNA triggers of these *PHAS* loci. *PHASIS* provides several output files, and these are described in detail in tool-specific sections. The three *PHASIS* components are:
 
 **1.** ***phasdetect***: Identifies library-specific phased-loci, prepares and organizes the ancillary data.
 
@@ -17,4 +17,4 @@ Atul Kakrana
 kakrana@udel.edu    
 
 Pingchuan Li    
-lipingchuan@gmail.com 
+lipingchuan@gmail.com
