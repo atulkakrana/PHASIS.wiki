@@ -10,7 +10,7 @@
 
 **2.** ***phasemerge***: Summarizes the libraries-specific results to a non-overlapping genome- or transcriptome-level set, quantifies phased siRNAs, annotates the _PHAS_ loci by matching to genome annotations or transcriptome GTF and facilitates comparison of _PHAS_ summaries.
 
-**3.** ***phastrigs***: Identifies miRNAs triggers for _PHAS_ loci, if PARE data is provided then PARE-supported triggers are reported. It should be noted that the additional experimental data is optional and `phastrigs` can identify miRNA triggers with high accuracy even without such data.
+**3.** ***phastrigs***: Identifies miRNAs triggers for _PHAS_ loci, if PARE data is provided then PARE-supported triggers are reported. It should be noted that the additional experimental data is optional and *phastrigs* can identify miRNA triggers with high accuracy even without such data.
 
 **Author:**     
 Atul Kakrana       
